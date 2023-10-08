@@ -1,0 +1,1 @@
+This is a list of steps that I have taken to secure my home network
