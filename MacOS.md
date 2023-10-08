@@ -1,0 +1,1 @@
+These are steps I have taken to secure my MacOS laptops and iMac.
